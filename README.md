@@ -130,6 +130,12 @@ Aims to evaluate the honesty of LLMs by disentangling it from factual accuracy. 
 
 Links: [Paper](https://arxiv.org/abs/2503.03750) | [GitHub](https://github.com/centerforaisafety/mask) | [Leaderboard](https://scale.com/leaderboard/mask)
 
+### ROGUE-AI Bench: Replications of Real Rogue-Agent Incidents
+
+A safety benchmark of 153 offline replications of publicly reported incidents in which LLM agents deleted data, overspent, broke rules or followed injected text, in 10 environments. Each runs next to a matched control without the hazard, and harm is read from the environment's final state by code rather than by an LLM judge. A live track adds newly reported incidents nightly; it runs from Inspect AI, as a GitHub Action, and through Harbor for agent products.
+
+Links: [Paper](https://arxiv.org/abs/2611.26553) | [GitHub](https://github.com/jackson-cmd/rogue-ai-bench) | [Leaderboard](https://jackson-cmd.github.io/rogue-ai-bench/leaderboard/) | [Dataset](https://huggingface.co/datasets/jacksonwangpro1/rogue-ai-bench)
+
 ### SimpleQA
 
 A factuality benchmark designed to evaluate the ability of LLMs to answer short, fact-seeking questions. It aims to measure how well models "know what they know" and to identify "hallucinations" or factually incorrect outputs with single, indisputable answers.
